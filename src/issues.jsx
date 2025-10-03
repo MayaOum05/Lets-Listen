@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./components/issues.css"; 
 
-const Listen = () => {
+const Issues = () => {
   const [expandedSection, setExpandedSection] = useState(null);
 
   const icons = [
@@ -94,4 +94,4 @@ const Listen = () => {
   );
 };
 
-export default Listen;
+export default Issues;

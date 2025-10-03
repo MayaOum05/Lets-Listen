@@ -1,4 +1,5 @@
 import GetInvolved from "./GetInvolved"
+import Issues from "./issues"
 import logo from './logo.svg'; // temporary unti real logo comes in
 
 
